@@ -18,9 +18,9 @@ export default function App() {
       <Stack.Navigator
         screenOptions={{
           headerStyle: {
-            backgroundColor: '#1E293B',
+            backgroundColor: '#13418a',
           },
-          headerTintColor: '#F8FAFC',
+          headerTintColor: '#fcf9f8',
         }}
       >
         <Stack.Screen

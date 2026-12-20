@@ -1,5 +1,5 @@
 import React from 'react';
-import { StyleSheet, Text, TouchableOpacity, View } from 'react-native';
+import { Alert, StyleSheet, Text, TouchableOpacity, View } from 'react-native';
 import { SafeAreaView } from 'react-native-safe-area-context';
 import { Ionicons } from '@expo/vector-icons';
 import { useNavigation } from '@react-navigation/native';
@@ -21,9 +21,21 @@ export default function RoutineListScreen() {
         <TouchableOpacity
           style={styles.button}
           onPress={() => navigation.navigate('ChestDetail')}
+          
         >
-          <Text style={styles.buttonText}>Ver Rutina de Pecho</Text>
+          <Text style={styles.buttonText}>Ver Rutina de Pecho</Text> 
+          <Ionicons name="arrow-forward" size={20} color="#0F172A" /> 
+          
+        </TouchableOpacity>
+
+         <TouchableOpacity
+          style={styles.button}
+          onPress={()=> Alert.alert ("Comienza rutina de entrenamiento")}
+        >
+          <Text style={styles.buttonText}>Comenzar rutina</Text>
           <Ionicons name="arrow-forward" size={20} color="#0F172A" />
+          
+          
         </TouchableOpacity>
       </View>
     </SafeAreaView>

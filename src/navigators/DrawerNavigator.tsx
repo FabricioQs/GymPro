@@ -22,7 +22,7 @@ export default function DrawerNavigator() {
       }}
     >
       <Drawer.Screen
-        name="Mi Entrenamiento"
+        name="GYM PRO - KEVIN QUISHPE"
         component={TabNavigator}
         options={{
           drawerIcon: ({ color, size }) => (
